@@ -1,0 +1,23 @@
+{
+  "name": "cinch",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Cinch — self-hosted, no-account file compression web app",
+  "workspaces": [
+    "server",
+    "shared",
+    "client"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @cinch/server",
+    "build": "npm run build -w @cinch/shared && npm run build -w @cinch/server && npm run build -w @cinch/client",
+    "test": "npm run test -w @cinch/server",
+    "typecheck": "npm run typecheck -w @cinch/shared && npm run build -w @cinch/shared && npm run typecheck -w @cinch/server && npm run typecheck -w @cinch/client"
+  },
+  "engines": {
+    "node": ">=20 <21"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}

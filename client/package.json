@@ -1,0 +1,10 @@
+{
+  "name": "@cinch/client",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cinch web client — placeholder package, built in a later stage.",
+  "scripts": {
+    "build": "echo \"@cinch/client: nothing to build yet (Stage 1 placeholder)\"",
+    "typecheck": "echo \"@cinch/client: nothing to typecheck yet (Stage 1 placeholder)\""
+  }
+}
